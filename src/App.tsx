@@ -24,7 +24,7 @@ function ScrollToTop() {
 
 function LandingPage() {
   return (
-    <div className="min-h-screen bg-warm-50 text-warm-900 antialiased">
+    <div className="min-h-screen bg-background text-foreground antialiased">
       <Navbar />
       <Hero />
       <SocialProof />

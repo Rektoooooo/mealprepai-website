@@ -1,24 +1,26 @@
 import { Link } from 'react-router-dom'
 import Navbar from './Navbar'
 import Footer from './Footer'
+import { Button } from '@/components/ui/button'
+import { Separator } from '@/components/ui/separator'
 
 export default function TermsOfUse() {
   return (
-    <div className="min-h-screen bg-warm-50 text-warm-900 antialiased">
+    <div className="min-h-screen bg-background text-foreground antialiased">
       <Navbar />
       <main className="pt-28 pb-20 px-6 lg:px-8">
         <article className="max-w-3xl mx-auto prose-warm">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2">Terms of Use</h1>
-          <p className="text-sm text-stone-400 mb-10">Effective date: March 1, 2026</p>
+          <h1 className="text-3xl font-bold text-foreground mb-2">Terms of Use</h1>
+          <p className="text-sm text-muted-foreground mb-10">Effective date: March 1, 2026</p>
 
-          <p className="text-stone-600 leading-relaxed mb-6">
+          <p className="text-muted-foreground leading-relaxed mb-6">
             Welcome to MealPrepAI. By downloading, installing, or using our application, you agree to be bound by these Terms of Use. If you do not agree with these terms, please do not use the app.
           </p>
 
           <Section title="1. Acceptance of Terms">
             <p>
               By accessing or using MealPrepAI, you confirm that you are at least 13 years old and agree to comply with and be bound by these Terms of Use and our{' '}
-              <Link to="/privacy" className="text-brand-600 hover:text-brand-700 underline">
+              <Link to="/privacy" className="text-primary hover:text-primary/80 underline">
                 Privacy Policy
               </Link>.
             </p>
@@ -92,17 +94,16 @@ export default function TermsOfUse() {
           <Section title="12. Contact Us">
             <p>
               If you have questions about these Terms of Use, please contact us at:{' '}
-              <a href="mailto:sebastian.kucera@icloud.com" className="text-brand-600 hover:text-brand-700 underline">
+              <a href="mailto:sebastian.kucera@icloud.com" className="text-primary hover:text-primary/80 underline">
                 sebastian.kucera@icloud.com
               </a>
             </p>
           </Section>
 
-          <div className="mt-12 pt-8 border-t border-stone-200">
-            <Link to="/" className="text-sm text-brand-600 hover:text-brand-700 font-medium">
-              &larr; Back to Home
-            </Link>
-          </div>
+          <Separator className="mt-12 mb-8" />
+          <Button variant="link" asChild className="px-0">
+            <Link to="/">&larr; Back to Home</Link>
+          </Button>
         </article>
       </main>
       <Footer />
@@ -110,11 +111,11 @@ export default function TermsOfUse() {
   )
 }
 
-function Section({ title, children }) {
+function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-8">
-      <h2 className="text-xl font-semibold text-stone-800 mb-3">{title}</h2>
-      <div className="text-stone-600 leading-relaxed space-y-3">{children}</div>
+      <h2 className="text-xl font-semibold text-foreground mb-3">{title}</h2>
+      <div className="text-muted-foreground leading-relaxed space-y-3">{children}</div>
     </section>
   )
 }

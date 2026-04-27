@@ -1,4 +1,4 @@
-const screenshots = {
+const screenshots: Record<string, string> = {
   today: '/screenshots/dashboard.png',
   plan: '/screenshots/meal-plan.png',
   recipes: '/screenshots/recipes.png',
@@ -6,13 +6,11 @@ const screenshots = {
   grocery: '/screenshots/grocery.png',
 }
 
-export default function PhoneMockup({ variant = 'today' }) {
+export default function PhoneMockup({ variant = 'today' }: { variant?: string }) {
   const src = screenshots[variant]
   return (
     <div className="relative group">
-      {/* Soft glow behind phone */}
-      <div className="absolute -inset-4 bg-brand-400/[0.06] blur-[40px] rounded-full scale-90 group-hover:scale-100 transition-transform duration-700" />
-
+      <div className="absolute -inset-4 bg-primary/[0.06] blur-[40px] rounded-full scale-90 group-hover:scale-100 transition-transform duration-700" />
       <img
         src={src}
         alt={`MealPrepAI ${variant} screen`}

@@ -1,31 +1,33 @@
 import { Link } from 'react-router-dom'
 import Navbar from './Navbar'
 import Footer from './Footer'
+import { Button } from '@/components/ui/button'
+import { Separator } from '@/components/ui/separator'
 
 export default function PrivacyPolicy() {
   return (
-    <div className="min-h-screen bg-warm-50 text-warm-900 antialiased">
+    <div className="min-h-screen bg-background text-foreground antialiased">
       <Navbar />
       <main className="pt-28 pb-20 px-6 lg:px-8">
         <article className="max-w-3xl mx-auto prose-warm">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2">Privacy Policy</h1>
-          <p className="text-sm text-stone-400 mb-10">Effective date: March 1, 2026</p>
+          <h1 className="text-3xl font-bold text-foreground mb-2">Privacy Policy</h1>
+          <p className="text-sm text-muted-foreground mb-10">Effective date: March 1, 2026</p>
 
-          <p className="text-stone-600 leading-relaxed mb-6">
+          <p className="text-muted-foreground leading-relaxed mb-6">
             MealPrepAI ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
           </p>
 
           <Section title="1. Information We Collect">
             <p>We collect the following types of information:</p>
-            <h4 className="font-semibold text-stone-800 mt-4 mb-1">Account Information</h4>
+            <h4 className="font-semibold text-foreground mt-4 mb-1">Account Information</h4>
             <p>When you create an account, we collect your email address and display name.</p>
 
-            <h4 className="font-semibold text-stone-800 mt-4 mb-1">Health & Nutrition Data</h4>
+            <h4 className="font-semibold text-foreground mt-4 mb-1">Health & Nutrition Data</h4>
             <p>
               To provide personalized meal plans, we collect information you provide such as calorie goals, macronutrient preferences (protein, carbs, fat), dietary restrictions, allergies, and food preferences.
             </p>
 
-            <h4 className="font-semibold text-stone-800 mt-4 mb-1">Usage & Analytics Data</h4>
+            <h4 className="font-semibold text-foreground mt-4 mb-1">Usage & Analytics Data</h4>
             <p>
               We automatically collect usage data including app interactions, device type, operating system version, and crash reports to improve app performance and user experience.
             </p>
@@ -68,7 +70,7 @@ export default function PrivacyPolicy() {
           <Section title="6. Data Retention & Deletion">
             <p>
               We retain your data for as long as your account is active. You may request deletion of your account and associated data at any time by contacting us at{' '}
-              <a href="mailto:sebastian.kucera@icloud.com" className="text-brand-600 hover:text-brand-700 underline">
+              <a href="mailto:sebastian.kucera@icloud.com" className="text-primary hover:text-primary/80 underline">
                 sebastian.kucera@icloud.com
               </a>. Upon request, we will delete your data within 30 days, except where retention is required by law.
             </p>
@@ -99,17 +101,16 @@ export default function PrivacyPolicy() {
           <Section title="10. Contact Us">
             <p>
               If you have questions about this Privacy Policy, please contact us at:{' '}
-              <a href="mailto:sebastian.kucera@icloud.com" className="text-brand-600 hover:text-brand-700 underline">
+              <a href="mailto:sebastian.kucera@icloud.com" className="text-primary hover:text-primary/80 underline">
                 sebastian.kucera@icloud.com
               </a>
             </p>
           </Section>
 
-          <div className="mt-12 pt-8 border-t border-stone-200">
-            <Link to="/" className="text-sm text-brand-600 hover:text-brand-700 font-medium">
-              &larr; Back to Home
-            </Link>
-          </div>
+          <Separator className="mt-12 mb-8" />
+          <Button variant="link" asChild className="px-0">
+            <Link to="/">&larr; Back to Home</Link>
+          </Button>
         </article>
       </main>
       <Footer />
@@ -117,11 +118,11 @@ export default function PrivacyPolicy() {
   )
 }
 
-function Section({ title, children }) {
+function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-8">
-      <h2 className="text-xl font-semibold text-stone-800 mb-3">{title}</h2>
-      <div className="text-stone-600 leading-relaxed space-y-3">{children}</div>
+      <h2 className="text-xl font-semibold text-foreground mb-3">{title}</h2>
+      <div className="text-muted-foreground leading-relaxed space-y-3">{children}</div>
     </section>
   )
 }
