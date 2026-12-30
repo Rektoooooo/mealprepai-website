@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion'
 import { Apple } from 'lucide-react'
 import PhoneMockup from './PhoneMockup'
+import AppStoreLink from './AppStoreLink'
 import { Button } from '@/components/ui/button'
+import { APP_STORE_PREFIX } from '@/lib/appStore'
 
 export default function FeatureHighlight() {
   return (
@@ -10,17 +12,17 @@ export default function FeatureHighlight() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.5 }} className="max-w-lg">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-stone-900 leading-tight">
-              Track your nutrition with precision
+              See your nutrition at a glance
             </h2>
             <p className="mt-6 text-lg text-stone-500 leading-relaxed">
-              Beautiful progress rings show your daily intake at a glance. Track calories, protein, carbs, fat, and fiber — all automatically calculated from your meal plan.
+              Your calories, protein, carbs and fat add up as you mark meals as eaten, with nothing to look up or type in. The app also works out your daily targets. They are estimates, not medical advice.
             </p>
 
             <div className="mt-8 flex gap-4">
               {[
-                { value: '1,850', label: 'kcal target' },
-                { value: '95%', label: 'accuracy' },
-                { value: '4.9', label: 'App Store' },
+                { value: '1,811', label: 'kcal target' },
+                { value: '136 g', label: 'protein target' },
+                { value: '204 g', label: 'carbs target' },
               ].map((stat) => (
                 <div key={stat.label} className="flex-1 rounded-xl bg-stone-50 border border-stone-200/60 p-3 text-center">
                   <p className="text-2xl font-extrabold tracking-tight text-stone-900">{stat.value}</p>
@@ -31,10 +33,10 @@ export default function FeatureHighlight() {
 
             <motion.div initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: 0.2 }} className="mt-8">
               <Button size="lg" asChild className="h-auto px-6 py-3 rounded-xl gap-2 bg-stone-900 hover:bg-stone-800">
-                <a href="https://apps.apple.com/app/id6758867234" target="_blank" rel="noopener noreferrer">
+                <AppStoreLink>
                   <Apple size={18} />
-                  Download on the App Store
-                </a>
+                  {APP_STORE_PREFIX} App Store
+                </AppStoreLink>
               </Button>
             </motion.div>
           </motion.div>

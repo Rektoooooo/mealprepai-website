@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion'
 import { Apple } from 'lucide-react'
 import PhoneMockup from './PhoneMockup'
+import AppStoreLink from './AppStoreLink'
 import { Button } from '@/components/ui/button'
+import { APP_STORE_PREFIX } from '@/lib/appStore'
 
 export default function Hero() {
   return (
@@ -10,28 +12,16 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left column */}
           <div className="max-w-xl">
-            {/* Social proof pill */}
+            {/* Which phones it is for */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               className="mb-8"
             >
-              <div className="inline-flex items-center gap-3 rounded-full border border-stone-200 bg-stone-50 py-2 px-4 text-sm">
-                <div className="flex -space-x-2">
-                  {['bg-stone-300', 'bg-stone-400', 'bg-stone-300', 'bg-stone-400'].map((bg, i) => (
-                    <div
-                      key={i}
-                      className={`w-7 h-7 rounded-full ${bg} border-2 border-white flex items-center justify-center text-[10px] font-bold text-white`}
-                    >
-                      {['S', 'M', 'E', 'D'][i]}
-                    </div>
-                  ))}
-                </div>
-                <p className="text-sm text-stone-500">
-                  Loved by <span className="font-semibold text-stone-900">100+</span> users
-                </p>
-              </div>
+              <p className="inline-flex rounded-full border border-stone-200 bg-stone-50 py-2 px-4 text-sm text-stone-500">
+                For iPhone with iOS 26 or later
+              </p>
             </motion.div>
 
             {/* Headline */}
@@ -55,7 +45,7 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-6 text-lg text-stone-500 leading-relaxed max-w-md"
             >
-              Personalized weekly meal plans, smart grocery lists, and a recipe library that adapts to your goals.
+              Personalized weekly meal plans, smart grocery lists, and recipes written for your goals and your taste.
             </motion.p>
 
             {/* App Store CTA */}
@@ -66,17 +56,13 @@ export default function Hero() {
               className="mt-8"
             >
               <Button size="lg" asChild className="h-auto px-7 py-4 rounded-2xl text-base gap-3 bg-stone-900 hover:bg-stone-800">
-                <a
-                  href="https://apps.apple.com/app/id6758867234"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
+                <AppStoreLink>
                   <Apple size={22} />
                   <div className="text-left">
-                    <p className="text-[10px] font-medium text-white/60 leading-none">Download on the</p>
+                    <p className="text-[10px] font-medium text-white/60 leading-none">{APP_STORE_PREFIX}</p>
                     <p className="text-sm font-bold leading-tight">App Store</p>
                   </div>
-                </a>
+                </AppStoreLink>
               </Button>
             </motion.div>
           </div>

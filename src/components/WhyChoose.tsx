@@ -5,17 +5,17 @@ const reasons = [
   {
     icon: Zap,
     title: 'Saves You Time',
-    description: "No more staring at the fridge wondering what to cook. Get a full week planned in seconds with AI.",
+    description: "No more staring at the fridge wondering what to cook. Get a full week planned in a few minutes with AI.",
   },
   {
     icon: ShieldCheck,
     title: 'Personalized to You',
-    description: "Whether you're keto, vegan, gluten-free, or just trying to eat better — plans adapt to your exact needs.",
+    description: "Whether you're keto, vegan, gluten-free, or just trying to eat better, every plan starts from your diet, your targets and your taste.",
   },
   {
     icon: Leaf,
     title: 'Reduce Food Waste',
-    description: 'Smart grocery lists mean you only buy what you need. No more forgotten vegetables going bad in the fridge.',
+    description: 'The grocery list comes from the recipes of your plan, so you buy what you are going to cook.',
   },
 ]
 

@@ -53,7 +53,7 @@ export default function Support() {
             <TopicCard
               icon={<Shield className="w-5 h-5 text-accent-foreground" />}
               title="Account & Data"
-              description="Need to delete your account or request your data? Contact us via email."
+              description="Delete your account in the app under Profile, Account. For a copy of your data, email us."
               linkTo="mailto:sebastian.kucera@icloud.com"
               linkLabel="Email us"
               external

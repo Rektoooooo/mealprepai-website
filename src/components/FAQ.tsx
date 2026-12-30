@@ -9,35 +9,39 @@ import {
 const faqs = [
   {
     q: 'What is MealPrepAI?',
-    a: 'MealPrepAI is an iOS app that uses artificial intelligence to create personalized weekly meal plans, generate smart grocery lists, and help you track your nutrition — all tailored to your dietary goals and preferences.',
+    a: 'MealPrepAI is an iPhone app that writes a meal plan around your targets, taste and allergies, makes the grocery list for it, and adds up the nutrition of what you eat.',
   },
   {
-    q: 'How does the AI generate meal plans?',
-    a: 'Our AI analyzes your calorie target, macro goals, dietary restrictions, cuisine preferences, and cooking skill level to generate a balanced weekly plan. It learns from your feedback and adjusts future plans accordingly.',
+    q: 'How does the AI write a meal plan?',
+    a: 'The app works out your daily calories and macros on your phone. It sends those targets, your diet, allergies, taste and cooking time to Claude, an AI made by Anthropic, which writes the recipes. This happens only after you allow it. Your favorite recipes give it a hint of what you like, and recent recipes are left out so you get something new.',
   },
   {
     q: 'What diets does MealPrepAI support?',
-    a: 'We support over 15 diet types including keto, vegan, vegetarian, paleo, Mediterranean, gluten-free, dairy-free, low-FODMAP, pescatarian, and more. You can also combine multiple restrictions.',
+    a: 'Vegetarian, vegan, pescatarian, keto, paleo, gluten-free, dairy-free, lactose-free, halal, kosher, low carb and low fat. You can combine several.',
+  },
+  {
+    q: 'Can I use it with a food allergy?',
+    a: 'You can pick common allergies or type in your own, and recipes are checked against them. But recipes are written by AI and can get an ingredient wrong, and no check sees what is in a packet. Always read every label.',
   },
   {
     q: 'Is MealPrepAI free to use?',
-    a: 'MealPrepAI offers a free tier with basic meal planning features. The premium subscription unlocks unlimited AI-generated plans, advanced macro tracking, the full recipe library, and smart grocery lists.',
+    a: 'Making new plans, and having AI write a new meal or replace an ingredient, needs a subscription. The app shows the price before you buy, and you can cancel at any time. Without a subscription you can still set your targets, add your own recipes, and use the plans and grocery lists you already have.',
   },
   {
     q: 'Is MealPrepAI available on Android?',
-    a: "MealPrepAI is currently available on iOS only. We're actively developing an Android version — join our waitlist to be notified when it launches.",
+    a: 'No, MealPrepAI is made for iPhone and needs iOS 26 or later.',
   },
   {
     q: 'Can I swap individual meals in my plan?',
-    a: 'Absolutely! Tap any meal to get AI-powered alternatives that match your remaining daily macros and calorie budget. You can also lock meals you love so they stay in future plans.',
+    a: 'Yes. Choose "Swap this meal" to get a new recipe with about the same calories, or pick one of the recipes you already have. You can also replace a single ingredient, and move or remove a meal.',
   },
   {
-    q: 'Does MealPrepAI sync with Apple Health?',
-    a: 'Yes, MealPrepAI integrates with Apple HealthKit to read your activity data and sync nutrition information, giving you a complete picture of your health in one place.',
+    q: 'Does MealPrepAI work with Apple Health?',
+    a: 'Yes, if you turn it on. The app can fill in your height and weight from Apple Health, and it saves the calories, protein, carbs, fat and fiber of the meals you mark as eaten.',
   },
   {
-    q: 'How many recipes are available?',
-    a: 'Our library includes over 2,000 recipes with step-by-step instructions, nutrition breakdowns, and prep time estimates. New recipes are added regularly based on seasonal ingredients and user requests.',
+    q: 'Where do the recipes come from?',
+    a: 'They are written for you when you make a plan, with ingredients, steps, times and estimated nutrition. The Recipes tab keeps them, together with the ones you add yourself.',
   },
 ]
 

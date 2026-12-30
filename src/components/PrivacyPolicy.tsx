@@ -41,7 +41,7 @@ export default function PrivacyPolicy() {
               <li>Your diet and allergies, and the foods and cuisines you like or avoid, including what you typed in yourself</li>
               <li>Your cooking skill and time, meals a day, how well your pantry is stocked, and metric or US units</li>
               <li>Your eating goals, and what you chose for the week, such as how busy it is</li>
-              <li>The names of recent recipes, so you don't get them again</li>
+              <li>The names of recent recipes, so you don't get them again, and of your favorites, as a hint of what you like</li>
               <li>The recipe you are changing, when you replace an ingredient</li>
             </ul>
             <p className="mt-3">

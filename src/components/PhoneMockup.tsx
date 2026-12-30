@@ -1,12 +1,11 @@
-const screenshots: Record<string, string> = {
-  today: '/screenshots/dashboard.png',
-  plan: '/screenshots/meal-plan.png',
-  recipes: '/screenshots/recipes.png',
-  generate: '/screenshots/generate.png',
-  grocery: '/screenshots/grocery.png',
+const screenshots = {
+  today: '/screenshots/today.webp',
+  plan: '/screenshots/plan.webp',
+  recipe: '/screenshots/recipe.webp',
+  grocery: '/screenshots/grocery.webp',
 }
 
-export default function PhoneMockup({ variant = 'today' }: { variant?: string }) {
+export default function PhoneMockup({ variant = 'today' }: { variant?: keyof typeof screenshots }) {
   const src = screenshots[variant]
   return (
     <div className="relative group">
@@ -14,6 +13,8 @@ export default function PhoneMockup({ variant = 'today' }: { variant?: string })
       <img
         src={src}
         alt={`MealPrepAI ${variant} screen`}
+        width={960}
+        height={1892}
         className="relative w-[280px] sm:w-[300px] drop-shadow-[0_20px_60px_rgba(28,25,23,0.25)]"
         loading="lazy"
       />

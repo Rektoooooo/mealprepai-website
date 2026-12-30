@@ -1,18 +1,18 @@
 import { motion } from 'framer-motion'
-import { Star, Download, Salad, Sparkles } from 'lucide-react'
+import { CalendarDays, Salad, ShieldCheck, ShoppingCart } from 'lucide-react'
 import { Separator } from '@/components/ui/separator'
 
 const stats = [
-  { icon: Star, value: '4.9', label: 'App Store Rating' },
-  { icon: Download, value: '100+', label: 'Downloads' },
-  { icon: Salad, value: '15+', label: 'Diet Types' },
-  { icon: Sparkles, value: '100%', label: 'AI Powered' },
+  { icon: CalendarDays, value: '1–14', label: 'Days in a plan' },
+  { icon: Salad, value: '12', label: 'Diets to combine' },
+  { icon: ShieldCheck, value: '9', label: 'Allergies, or type your own' },
+  { icon: ShoppingCart, value: '1', label: 'Grocery list with every plan' },
 ]
 
 const containerVariants = { hidden: {}, visible: { transition: { staggerChildren: 0.08 } } }
 const itemVariants = { hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0, transition: { duration: 0.4 } } }
 
-export default function SocialProof() {
+export default function KeyFacts() {
   return (
     <section className="relative bg-white">
       <Separator />

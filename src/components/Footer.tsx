@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { Apple } from 'lucide-react'
+import AppStoreLink from './AppStoreLink'
 import { Button } from '@/components/ui/button'
+import { APP_STORE_PREFIX } from '@/lib/appStore'
 import { Separator } from '@/components/ui/separator'
 
 export default function Footer() {
@@ -17,16 +19,16 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-3 text-sm text-stone-500 leading-relaxed max-w-xs">
-              Download MealPrepAI and start eating smarter today.
+              Meal plans, recipes and grocery lists for iPhone.
             </p>
             <Button size="sm" asChild className="mt-4 gap-2 h-auto py-2 px-4 bg-stone-900 hover:bg-stone-800">
-              <a href="https://apps.apple.com/app/id6758867234" target="_blank" rel="noopener noreferrer">
+              <AppStoreLink>
                 <Apple size={14} />
                 <div className="text-left">
-                  <p className="text-[8px] font-medium opacity-60 leading-none">Download on the</p>
+                  <p className="text-[8px] font-medium opacity-60 leading-none">{APP_STORE_PREFIX}</p>
                   <p className="text-[11px] font-bold leading-tight">App Store</p>
                 </div>
-              </a>
+              </AppStoreLink>
             </Button>
           </div>
 

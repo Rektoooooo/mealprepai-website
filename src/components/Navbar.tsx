@@ -10,13 +10,14 @@ import {
   SheetTitle,
   SheetClose,
 } from '@/components/ui/sheet'
+import AppStoreLink from './AppStoreLink'
 import { Button } from '@/components/ui/button'
+import { RELEASED } from '@/lib/appStore'
 
 const navLinks = [
-  { label: 'Features', href: '#features' },
-  { label: 'How It Works', href: '#why-choose' },
-  { label: 'Testimonials', href: '#testimonials' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'Features', href: '/#features' },
+  { label: 'How It Works', href: '/#why-choose' },
+  { label: 'FAQ', href: '/#faq' },
 ]
 
 export default function Navbar() {
@@ -69,14 +70,10 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <Button size="sm" variant="outline" asChild className="hidden md:inline-flex border-stone-300 text-stone-900 hover:bg-stone-50">
-            <a
-              href="https://apps.apple.com/app/id6758867234"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <AppStoreLink>
               <Apple size={16} />
-              App Store
-            </a>
+              {RELEASED ? 'App Store' : 'Coming soon'}
+            </AppStoreLink>
           </Button>
 
           {/* Mobile menu */}
@@ -115,14 +112,10 @@ export default function Navbar() {
                 ))}
                 <SheetClose asChild>
                   <Button asChild className="mt-4 bg-stone-900 hover:bg-stone-800">
-                    <a
-                      href="https://apps.apple.com/app/id6758867234"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <AppStoreLink>
                       <Apple size={16} />
-                      Download App
-                    </a>
+                      {RELEASED ? 'Download App' : 'Coming soon to the App Store'}
+                    </AppStoreLink>
                   </Button>
                 </SheetClose>
               </div>
