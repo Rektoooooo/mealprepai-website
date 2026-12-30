@@ -4,6 +4,9 @@ import Footer from './Footer'
 import { Button } from '@/components/ui/button'
 import { Separator } from '@/components/ui/separator'
 
+const MADE_BY = 'Sebastián Kučera, Czech Republic'
+const CONTACT_EMAIL = 'sebastian.kucera@icloud.com'
+
 export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen bg-background text-foreground antialiased">
@@ -11,99 +14,129 @@ export default function PrivacyPolicy() {
       <main className="pt-28 pb-20 px-6 lg:px-8">
         <article className="max-w-3xl mx-auto prose-warm">
           <h1 className="text-3xl font-bold text-foreground mb-2">Privacy Policy</h1>
-          <p className="text-sm text-muted-foreground mb-10">Effective date: March 1, 2026</p>
+          <p className="text-sm text-muted-foreground mb-10">Effective date: December 30, 2026</p>
 
           <p className="text-muted-foreground leading-relaxed mb-6">
-            MealPrepAI ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+            MealPrepAI ("we," "our," or "us") is made by {MADE_BY}. This policy explains what the MealPrepAI app for iPhone does with your data.
           </p>
 
-          <Section title="1. Information We Collect">
-            <p>We collect the following types of information:</p>
-            <h4 className="font-semibold text-foreground mt-4 mb-1">Account Information</h4>
-            <p>When you create an account, we collect your email address and display name.</p>
-
-            <h4 className="font-semibold text-foreground mt-4 mb-1">Health & Nutrition Data</h4>
-            <p>
-              To provide personalized meal plans, we collect information you provide such as calorie goals, macronutrient preferences (protein, carbs, fat), dietary restrictions, allergies, and food preferences.
-            </p>
-
-            <h4 className="font-semibold text-foreground mt-4 mb-1">Usage & Analytics Data</h4>
-            <p>
-              We automatically collect usage data including app interactions, device type, operating system version, and crash reports to improve app performance and user experience.
-            </p>
-          </Section>
-
-          <Section title="2. How We Use Your Information">
+          <Section title="1. In Short">
             <ul className="list-disc pl-5 space-y-2">
-              <li>Generate personalized meal plans and nutrition recommendations</li>
-              <li>Maintain and improve the app's functionality</li>
-              <li>Communicate with you about your account or support requests</li>
-              <li>Analyze usage patterns to improve user experience</li>
-              <li>Ensure security and prevent fraud</li>
+              <li>Your body data stays on your phone.</li>
+              <li>To write recipes, we send your food choices and daily targets to Claude, an AI made by Anthropic. This happens only after you allow it.</li>
+              <li>We show no ads, we don't track you, and we don't sell your data.</li>
             </ul>
           </Section>
 
-          <Section title="3. Data Storage & Security">
+          <Section title="2. What Stays on Your Phone">
             <p>
-              Your data is stored securely using industry-standard encryption and security practices. We use Firebase (provided by Google) for authentication and data storage. All data is transmitted over encrypted connections (TLS/SSL).
+              Your name, photo, age, sex, height, weight, activity level and goal weight, your grocery lists, and the meals you marked as eaten. The app works out your daily calories, protein, carbs and fat from it on your phone, and only those targets are sent. We have no copy of the rest. It is gone when you delete the app, unless it is in your phone's own backup.
             </p>
           </Section>
 
-          <Section title="4. Third-Party Services">
-            <p>We use the following third-party services that may collect information:</p>
+          <Section title="3. What We Send to Our Server and to Claude">
+            <p>When you ask for a plan, another meal, or a replacement for an ingredient, the app sends:</p>
             <ul className="list-disc pl-5 space-y-2 mt-2">
-              <li><strong>Firebase Authentication</strong> — for secure user sign-in</li>
-              <li><strong>Firebase Analytics</strong> — for understanding app usage and performance</li>
-              <li><strong>Apple App Store</strong> — for app distribution and in-app purchases</li>
+              <li>Your daily calories, protein, carbs and fat</li>
+              <li>Your diet and allergies, and the foods and cuisines you like or avoid, including what you typed in yourself</li>
+              <li>Your cooking skill and time, meals a day, how well your pantry is stocked, and metric or US units</li>
+              <li>Your eating goals, and what you chose for the week, such as how busy it is</li>
+              <li>The names of recent recipes, so you don't get them again</li>
+              <li>The recipe you are changing, when you replace an ingredient</li>
             </ul>
             <p className="mt-3">
-              These services have their own privacy policies, and we encourage you to review them.
+              Our server passes this to Claude, an AI made by Anthropic, which writes the recipes. We don't send Anthropic your name, email address or account number.
             </p>
-          </Section>
-
-          <Section title="5. Data Sharing">
             <p>
-              We do not sell, trade, or rent your personal information to third parties. We may share anonymized, aggregated data for analytics purposes. We may disclose information if required by law or to protect our rights.
+              The app asks for your permission before the first time. You can take it back at any time in the app under Profile, "What Claude gets". New recipes can't be made without it, but everything else keeps working.
             </p>
           </Section>
 
-          <Section title="6. Data Retention & Deletion">
-            <p>
-              We retain your data for as long as your account is active. You may request deletion of your account and associated data at any time by contacting us at{' '}
-              <a href="mailto:sebastian.kucera@icloud.com" className="text-primary hover:text-primary/80 underline">
-                sebastian.kucera@icloud.com
-              </a>. Upon request, we will delete your data within 30 days, except where retention is required by law.
-            </p>
-          </Section>
-
-          <Section title="7. Children's Privacy">
-            <p>
-              MealPrepAI is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we discover that a child under 13 has provided us with personal information, we will delete it promptly. If you believe a child has provided us with their data, please contact us.
-            </p>
-          </Section>
-
-          <Section title="8. Your Rights">
-            <p>You have the right to:</p>
-            <ul className="list-disc pl-5 space-y-2 mt-2">
-              <li>Access the personal data we hold about you</li>
-              <li>Request correction of inaccurate data</li>
-              <li>Request deletion of your data</li>
-              <li>Withdraw consent for data processing</li>
+          <Section title="4. Your Account and Technical Data">
+            <ul className="list-disc pl-5 space-y-2">
+              <li><strong>As a guest</strong>, you have an account with a random number and no name or email address.</li>
+              <li><strong>With Sign in with Apple</strong>, we store your Apple account number for this app and the email address you choose to share. Apple lets you hide your real address.</li>
+              <li><strong>Technical data:</strong> our server records your IP address, the type of device and app version, and the time of a request. We use this only to run the service, find errors and keep it secure.</li>
+              <li><strong>If you email us</strong>, we use your address and message only to answer you.</li>
             </ul>
           </Section>
 
-          <Section title="9. Changes to This Policy">
+          <Section title="5. Purchases">
             <p>
-              We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy within the app and updating the effective date above.
+              Apple handles the payment, so we never see your card details. We store which subscription you bought, its transaction numbers, and when it started and ends, to know that it is valid. We also count how many plans and changes a subscription asks for each day, to keep to the daily limits.
             </p>
           </Section>
 
-          <Section title="10. Contact Us">
+          <Section title="6. Apple Health">
             <p>
-              If you have questions about this Privacy Policy, please contact us at:{' '}
-              <a href="mailto:sebastian.kucera@icloud.com" className="text-primary hover:text-primary/80 underline">
-                sebastian.kucera@icloud.com
-              </a>
+              The app uses Apple Health only if you turn it on. It reads your height and weight when you ask it to fill them in, and it saves the calories, protein, carbs, fat and fiber of meals you mark as eaten. Data from Apple Health is never sent to our server or to Anthropic, and never used for advertising.
+            </p>
+          </Section>
+
+          <Section title="7. Who Handles Your Data">
+            <ul className="list-disc pl-5 space-y-2">
+              <li><ExternalLink href="https://supabase.com/privacy">Supabase</ExternalLink> runs our server and database. The database is in Frankfurt, Germany. Requests are answered at the location closest to you.</li>
+              <li><ExternalLink href="https://www.anthropic.com/legal/privacy">Anthropic</ExternalLink> (USA) runs Claude, which writes the recipes. Its terms don't allow it to train its AI on this data. It deletes the data within 30 days, or later if the law or its safety rules require that.</li>
+              <li><ExternalLink href="https://www.apple.com/legal/privacy/">Apple</ExternalLink> handles Sign in with Apple and payments.</li>
+            </ul>
+            <p className="mt-3">
+              Supabase and Anthropic may use your data only to provide their service to us, and their contracts require them to protect it as this policy does. They may handle some of it outside the EU, for example in the USA. For that, their contracts include the EU's standard contractual clauses. We share data with nobody else, unless the law requires it.
+            </p>
+          </Section>
+
+          <Section title="8. How Long We Keep It">
+            <ul className="list-disc pl-5 space-y-2">
+              <li><strong>What you sent for a plan</strong> (such as diet, allergies and targets) is erased from our database when the plan is finished. If a plan fails or gets stuck, it is erased after about a week.</li>
+              <li><strong>What you sent to change a meal or an ingredient</strong> is not saved in our database.</li>
+              <li><strong>The finished plan</strong> stays on our server so your phone can fetch it. It is erased when you make a new plan more than 30 days later, or when you delete your account.</li>
+              <li><strong>Technical logs</strong> are deleted after 7 days. The IP address and device type of your current sign-in stay until you sign out or delete your account.</li>
+              <li><strong>The daily count</strong> of plans and changes is erased after a few days.</li>
+              <li><strong>Your account and purchase records</strong> stay until you delete your account.</li>
+            </ul>
+            <p className="mt-3">
+              You can delete your account in the app under Profile, Account. This erases your account, plans and purchase records from our database right away. Copies in our daily backups are gone after 7 days. What stays longer is the transaction number of a refunded purchase, without a link to you, so that a refund can't be used again.
+            </p>
+          </Section>
+
+          <Section title="9. Why We May Use Your Data">
+            <ul className="list-disc pl-5 space-y-2">
+              <li><strong>Your permission:</strong> your food choices, allergies and targets, and Apple Health.</li>
+              <li><strong>To give you what you asked for:</strong> your account, your plans and your subscription.</li>
+              <li><strong>Our legitimate interest</strong> in a service that is secure and not misused: technical data, daily limits and refunded purchases.</li>
+            </ul>
+          </Section>
+
+          <Section title="10. Your Rights">
+            <p>You have the right to:</p>
+            <ul className="list-disc pl-5 space-y-2 mt-2">
+              <li>Get a copy of the personal data we have about you, also in a form you can take elsewhere</li>
+              <li>Have it corrected or deleted</li>
+              <li>Object to how we use it, or limit it</li>
+              <li>Take back your permission at any time</li>
+            </ul>
+            <p className="mt-3">
+              Write to us and we will answer within a month. If you live in the EU, you can also complain to the data protection authority in your country.
+            </p>
+          </Section>
+
+          <Section title="11. Age">
+            <p>
+              MealPrepAI is made for people aged 18 and over. If you believe someone younger has given us data, please contact us and we will delete it.
+            </p>
+          </Section>
+
+          <Section title="12. Changes to This Policy">
+            <p>
+              We will post changes on this page and update the date above. If we want to use your data in a new way that needs your permission, the app will ask you first.
+            </p>
+          </Section>
+
+          <Section title="13. Contact Us">
+            <p>
+              If you have questions about this policy or your data, write to us at{' '}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="text-primary hover:text-primary/80 underline">
+                {CONTACT_EMAIL}
+              </a>.
             </p>
           </Section>
 
@@ -124,5 +157,13 @@ function Section({ title, children }: { title: string; children: React.ReactNode
       <h2 className="text-xl font-semibold text-foreground mb-3">{title}</h2>
       <div className="text-muted-foreground leading-relaxed space-y-3">{children}</div>
     </section>
+  )
+}
+
+function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className="text-primary hover:text-primary/80 underline">
+      {children}
+    </a>
   )
 }
